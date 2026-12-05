@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Brotito</string>
+    <string name="title_activity_main">Brotito</string>
+    <string name="package_name">co.sena.brotito</string>
+    <string name="custom_url_scheme">co.sena.brotito</string>
+</resources>
