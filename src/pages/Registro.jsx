@@ -1,3 +1,5 @@
+/* Módulo de registro (HU-RF01): formulario controlado con useState, validaciones de datos/duplicados y guardado. */
+
 import { useState } from "react";
 import { EMAIL_REGEX, hashPassword, uid } from "../utils/auth";
 

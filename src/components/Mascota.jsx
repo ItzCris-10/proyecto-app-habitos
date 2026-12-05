@@ -1,3 +1,5 @@
+/* Componente reutilizable que renderiza el SVG animado de la mascota Brotito (El logo animado) con tamaño configurable por props. */
+
 export default function Mascota({ size = 96 }) {
   return (
     <svg

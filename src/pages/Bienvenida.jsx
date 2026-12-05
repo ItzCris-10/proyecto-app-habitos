@@ -1,3 +1,5 @@
+/* Pantalla inicial de Brotito con la mascota y los botones para navegar a Registro o Inicio de sesión. */
+
 import Mascota from "../components/Mascota";
 
 export default function Bienvenida({ onIrARegistro, onIrALogin }) {

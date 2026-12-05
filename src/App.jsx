@@ -1,3 +1,5 @@
+/* Componente principal: coordina las vistas, sincroniza la base local con useEffect, muestra toasts y gestiona la sesión. */
+
 import { useEffect, useState } from "react";
 import { cargarDb, guardarDb } from "./utils/auth";
 import Mascota from "./components/Mascota";

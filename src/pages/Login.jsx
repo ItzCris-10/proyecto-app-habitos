@@ -1,3 +1,5 @@
+/* Módulo de inicio de sesión (HU-RF02): valida credenciales contra los usuarios registrados y da acceso al sistema. */
+
 import { useState } from "react";
 import Mascota from "../components/Mascota";
 import { hashPassword } from "../utils/auth";
